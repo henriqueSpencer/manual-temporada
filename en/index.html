@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book materials</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:'Iowan Old Style',Palatino,'Book Antiqua',Georgia,serif;line-height:1.55;font-size:18px}
+main{max-width:680px;margin:0 auto;padding:64px 24px 96px}
+.k{font-family:'Avenir Next','Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#444;margin:0 0 14px}
+h1{font-weight:normal;font-size:40px;line-height:1.1;margin:0 0 18px}
+h2{font-weight:normal;font-size:28px;margin:64px 0 14px;padding-top:28px;border-top:1px solid #111}
+h3{font-family:'Avenir Next','Helvetica Neue',Arial,sans-serif;font-size:16px;font-weight:600;margin:0 0 10px}
+h3 span{display:inline-block;width:2em;color:#666;font-weight:400}
+p{margin:0 0 14px}
+a.dl{display:inline-block;margin:10px 0 6px;padding:12px 20px;border:1px solid #111;color:#111;text-decoration:none;font-family:'Avenir Next','Helvetica Neue',Arial,sans-serif;font-size:15px}
+a.dl:hover{background:#111;color:#fff}
+.pedido{margin:0 0 34px}
+pre{font-family:'SF Mono',Menlo,Consolas,monospace;font-size:13.5px;line-height:1.55;white-space:pre-wrap;margin:0 0 8px;padding:0 0 0 16px;border-left:1px solid #111}
+button{font-family:'Avenir Next','Helvetica Neue',Arial,sans-serif;font-size:13px;background:none;border:1px solid #999;padding:5px 12px;cursor:pointer;color:#111}
+button:hover{border-color:#111}
+footer{margin-top:72px;padding-top:20px;border-top:1px solid #111;font-size:14px;color:#444}
+ul{padding-left:1.2em;margin:0 0 14px}
+</style></head><body><main>
+<p class="k">Book materials</p>
+<h1>Spreadsheets and AI prompts</h1>
+<p>This page goes with Rafael Antunes's guide to your first short-term rental. Here are the editable spreadsheets and the AI prompts, ready to copy.</p>
+
+<h2>Spreadsheets</h2>
+<p>One file with a calculator and the sixteen tables from the book. It opens in Excel, Google Sheets and Numbers.</p>
+<ul>
+<li>The <em>Calculator</em> tab runs the return math and the maximum purchase price. Replace the values in gray with yours.</li>
+<li>The other tabs hold each chapter's templates, with example numbers.</li>
+</ul>
+<p><a class="dl" href="spreadsheets.xlsx" download>Download the spreadsheets (.xlsx)</a></p>
+
+<h2>AI prompts</h2>
+<p>Copy the prompt, replace what is in brackets with your data and paste it into the AI tool you use. AI organizes and writes, but it does not know prices in your city or the platforms' current rules. Check what it says.</p>
+<section class="pedido"><h3><span>0</span>Context conversation</h3><pre id="p0">I am going to buy and set up a small short-term rental property in [CITY,
+COUNTRY]. I have [CAPITAL] for the project and [HOURS PER WEEK] to run it.
+Keep this context for the next prompts. Rules for the whole conversation: do
+not invent market data, prices, laws or platform rules; when you don&#x27;t know,
+say so and ask me for the number. Show the math step by step.</pre><button data-t="p0">Copy</button></section><section class="pedido"><h3><span>1</span>Calculate the purchase ceiling</h3><pre id="p1">I have [CAPITAL] to invest in a small short-term rental in [CITY]. Set aside
+[X]% for closing costs, transfer taxes, renovation and furniture. My minimum
+net return is [Y]% per month. Calculate my maximum purchase price and show the
+math step by step. Do not invent market data: list what I need to confirm and
+where to confirm it.</pre><button data-t="p1">Copy</button></section><section class="pedido"><h3><span>2</span>Compare neighborhoods and properties</h3><pre id="p2">Below are my notes on [N] short-term rental listings in [NEIGHBORHOOD A] and
+[NEIGHBORHOOD B]: price on 4 dates, unavailable nights in the next 30 days and
+number of reviews. Build a table and calculate the median monthly revenue for
+each neighborhood. Then compare two properties: [PROPERTY 1, total price] and
+[PROPERTY 2, total price]. Say which one wins on the ratio of net revenue to
+price, and point out the limits of this estimate. Do not invent data I did not
+give you.</pre><button data-t="p2">Copy</button></section><section class="pedido"><h3><span>3</span>Read a sale listing</h3><pre id="p3">Read this sale listing: [TEXT]. Calculate the price per square foot and
+compare it with the neighborhood average of [PRICE PER SQ FT]. List what is
+missing from the listing, 10 questions to ask the seller, possible reasons for
+the price being below average and signs of a duplicate listing, bait pricing
+or a scam.</pre><button data-t="p3">Copy</button></section><section class="pedido"><h3><span>4</span>Audit the return math</h3><pre id="p4">This is my feasibility spreadsheet: [DATA]. Check the formulas and point out
+costs I forgot: platform fee, fee on the cleaning fee, replacements, permits,
+taxes. Build the pessimistic, realistic and optimistic scenarios. Give me the
+maximum purchase price at which the realistic scenario still delivers [Y]% per
+month. Do not invent values: mark what I need to confirm.</pre><button data-t="p4">Copy</button></section><section class="pedido"><h3><span>5</span>Read the building rules and minutes</h3><pre id="p5">This is the text of the building&#x27;s bylaws, rules and meeting minutes: [TEXT].
+Copy word for word every passage about the building&#x27;s use, leasing, minimum
+lease terms, short-term rental, guests and visitors. Do not interpret the law.
+List the questions for a lawyer, for the building manager and for the city
+(permits, night caps, occupancy taxes, zoning).</pre><button data-t="p5">Copy</button></section><section class="pedido"><h3><span>6</span>Rehearse the negotiation</h3><pre id="p6">Play the role of an owner asking [ASKING PRICE] for this property:
+[DESCRIPTION]. Push back the way a real person would. My target is [TARGET].
+After 6 exchanges, step out of the role and tell me where I gave in too early
+or said more than I needed to.</pre><button data-t="p6">Copy</button></section><section class="pedido"><h3><span>7</span>Build the document checklist</h3><pre id="p7">I am going to buy a resale apartment from a private seller in [CITY, STATE OR
+REGION, COUNTRY]. Build a document checklist in two layers: required and
+precautionary. Say who provides each one. Then explain in plain language these
+terms from the title report: [TERMS]. Mark what varies by location and what I
+should confirm with a lawyer, title company or conveyancer.</pre><button data-t="p7">Copy</button></section><section class="pedido"><h3><span>8</span>Read the purchase contract</h3><pre id="p8">Read this purchase contract: [TEXT]. Point out internal contradictions,
+missing clauses (prior debts, possession, penalties, deposit, who gets paid)
+and risks for the buyer. Do not state anything that depends on checking an
+outside source: list what I need to verify and where.</pre><button data-t="p8">Copy</button></section><section class="pedido"><h3><span>9</span>See the renovated property before spending</h3><pre id="p9">Generate a realistic image of this studio renovated, based on the attached
+photo. REQUIRED LAYOUT, do not change: [window position], [entrance door
+position], [bathroom door position], [kitchen position].
+Style: [ONE style]. Floor: [material]. Furniture: [list].
+Forbidden: moving doors or walls, putting furniture in walkways.
+Camera: [from where to where].</pre><button data-t="p9">Copy</button></section><section class="pedido"><h3><span>10</span>Shopping list and work schedule</h3><pre id="p10">Studio of [SQ FT], floor plan: [DESCRIPTION]. Spending ceiling: [AMOUNT].
+Target guest: [PROFILE]. Build the shopping list in order of priority and a
+week-by-week work schedule. Leave prices blank for me to quote. Point out
+where saving now will cost me more later.</pre><button data-t="p10">Copy</button></section><section class="pedido"><h3><span>11</span>Review the listing title and description</h3><pre id="p11">This is the draft title and description for my listing: [TEXT]. Target guest:
+[PROFILE]. Rewrite it using only the facts I gave you. Title of up to [50]
+characters and description of up to [500], counted. Where information is
+missing, write [CONFIRM] instead of inventing an amenity or a distance.</pre><button data-t="p11">Copy</button></section><section class="pedido"><h3><span>12</span>Build the price calendar</h3><pre id="p12">My competitors charge [RANGES]. Events and holidays in [CITY] over the next
+12 months: [LIST]. Build a calendar with a launch price, base price, minimum
+by season and a weekly adjustment rule. Do not invent event dates: use only
+the ones I listed.</pre><button data-t="p12">Copy</button></section><section class="pedido"><h3><span>13</span>Review the pricing tool settings</h3><pre id="p13">I use [PRICING TOOL] for a [PROPERTY TYPE] in [CITY]. Base: [BASE]. Minimum:
+[MINIMUM]. Competitors charge [RANGES]. Settings: minimum stay [X],
+last-minute discount [Y], gap-night rule [ON/OFF]. Last month: occupancy [%],
+average nightly rate [AMOUNT], nights sold at the minimum [N], bookings with a
+discount [N]. Tell me what this suggests about my base and minimum, which
+single setting to change first and what to watch for two weeks. Do not invent
+market data.</pre><button data-t="p13">Copy</button></section><section class="pedido"><h3><span>14</span>Write the guest messages</h3><pre id="p14">Write in a [TONE] tone, at most 3 lines each, the messages for: booking
+confirmed, house manual, request for arrival time, apartment ready, day before
+checkout and checkout day with a review request. House details: [DETAILS].
+They should not sound automated. Then draft a reply to this review: [TEXT].</pre><button data-t="p14">Copy</button></section><section class="pedido"><h3><span>15</span>Compare projected and actual</h3><pre id="p15">Projected: [SPREADSHEET DATA]. Actual over [N] months: [DATA]. Compare line by
+line, calculate the annual net return on the total investment of [AMOUNT] and
+tell me which assumptions I got wrong and what to adjust first.</pre><button data-t="p15">Copy</button></section>
+<footer><p>The numbers in the spreadsheets are examples. Nothing here is legal, tax or investment advice. Independent publication, not affiliated with any platform mentioned in the book.</p></footer>
+</main>
+<script>
+document.querySelectorAll('button[data-t]').forEach(function(b){b.addEventListener('click',function(){
+  var t=document.getElementById(b.dataset.t).textContent;
+  navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)});
+})});
+</script>
+</body></html>
